@@ -61,7 +61,7 @@ namespace RsportRiaTests.Tests
                         By.XPath($"//a[contains(text(), '{section}')]")
                     );
 
-                    // ИСПРАВЛЕНО: используем Assert.That вместо Assert.IsTrue
+                  
                     Assert.That(sectionElement.Displayed, Is.True,
                         $"Раздел навигации '{section}' не виден на странице.");
 
@@ -88,7 +88,7 @@ namespace RsportRiaTests.Tests
 
                 Console.WriteLine($"Найдено новостных элементов: {articles.Count}");
 
-                // ИСПРАВЛЕНО: используем Assert.That
+               
                 Assert.That(articles.Count, Is.GreaterThan(3),
                     "Слишком мало новостных элементов на странице (меньше 3)");
 
@@ -102,7 +102,7 @@ namespace RsportRiaTests.Tests
                     }
                 }
 
-                // ИСПРАВЛЕНО: используем Assert.That
+                
                 Assert.That(anyVisible, Is.True,
                     "Ни один новостной элемент не является видимым");
             }
@@ -143,7 +143,7 @@ namespace RsportRiaTests.Tests
                     }
                     catch
                     {
-                        // Продолжаем поиск со следующим селектором
+                        
                     }
                 }
 
